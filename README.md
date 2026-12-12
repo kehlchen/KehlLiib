@@ -2,6 +2,10 @@
 
 # KehlLib
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kehlchen/KehlLiib/refs/heads/master/banner.png" alt="KehlLib Banner" width="100%">
+</p>
+
 **A modular development framework for Paper and Purpur plugins.**
 
 KehlLib provides reusable APIs and infrastructure for Minecraft server developers. Instead of rebuilding lifecycle management, scheduling, persistence, commands, GUIs, and integrations in every plugin, you can build on a shared and modular foundation.
